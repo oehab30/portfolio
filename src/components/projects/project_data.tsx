@@ -16,7 +16,7 @@ export const projects = [
   {
     id: "03",
     title: "Aurene",
-    category: "React 18 • TypeScript • Tailwind CSS • shadcn ui • zod • tanstack query • axios •",
+    category: "React 18 • TypeScript • Tailwind CSS • shadcn ui • Zod • tanstack query • axios •",
     image: "/pictures/aurene.AVIF",
     link: "https://aurene.vercel.app/"
   },
@@ -51,7 +51,7 @@ export const projects = [
   {
     id: "08",
     title: "Cineplay",
-    category: "React 18 • TypeScript • Tailwind CSS • shadcn ui • axios •",
+    category: "React 18 • Express • TypeScript • Tailwind CSS • shadcn ui • axios • Zod • JWT• tanstack query  ",
     image: "/pictures/CinePlay.AVIF",
     link: "#"
   }
